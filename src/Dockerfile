@@ -1,4 +1,4 @@
-FROM denoland/deno:2.2.3
+FROM denoland/deno:alpine-2.8.3
 ENV DENO_CERT=./NSrootcaCert.pem
 WORKDIR /app
 COPY . .
